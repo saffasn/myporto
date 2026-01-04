@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saffanah Shofwatun Nisa • Matcha Portfolio</title>
+  <meta name="description" content="Matcha-themed portfolio: UI/UX, Data, and Engineering mindset.">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg-glow"></div>
+  <div class="grain"></div>
+  <div class="bubbles" id="bubbles"></div>
+
+  <!-- Header / Nav -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="Go to Home">
+        <span class="brand-dot"></span>
+        <span class="brand-text">
+          <strong>MatchaFolio</strong>
+          <small>calm • clear • cute</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a class="chip" href="#projects">Projects</a>
+        <a class="chip" href="#education">Education</a>
+        <a class="chip" href="#skills">Skills</a>
+        <a class="chip" href="#contact">Contact</a>
+        <a class="chip chip-accent" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn" id="themeBtn" title="Toggle theme">
+          <span id="themeIcon">🌙</span><span class="hide-sm">Theme</span>
+        </button>
+        <button class="btn btn-primary" id="copyEmailBtn" title="Copy Email">🍵 Copy Email</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="wrap hero">
+    <section class="hero-grid">
+      <div class="card hero-card reveal">
+        <div class="kicker">🌿 My name is</div>
+        <h1 class="title">
+          <span class="name">Saffanah Shofwatun Nisa</span>
+          <span class="spark">✨</span>
+        </h1>
+
+        <p class="subtitle">
+          <strong>Data Analyst • UI/UX Designer • Engineering Enthusiast • Matcha-Powered Traveler</strong>
+        </p>
+
+        <!-- typing -->
+        <div class="typing">
+          <span class="typing-dot"></span>
+          <span id="typedText" aria-live="polite"></span>
+          <span class="caret" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>📊 Data</strong>
+            <small>messy → meaningful</small>
+          </div>
+          <div class="mini">
+            <strong>🎨 UI/UX</strong>
+            <small>clarity first</small>
+          </div>
+          <div class="mini">
+            <strong>🍵 Matcha</strong>
+            <small>calm energy</small>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card hero-side reveal">
+        <div class="avatar">
+          <div class="avatar-ring">
+            <div class="avatar-core" aria-hidden="true"></div>
+          </div>
+          <div class="avatar-meta">
+            <strong>Informatics Engineer</strong>
+            <small>UI/UX • Web • Data</small>
+          </div>
+        </div>
+
+        <div class="about-block">
+          <h2 class="section-h">🌸 About Me</h2>
+
+          <pre class="code">
+<code>const saffa = {
+  favDrink: "iced matcha latte 🍵",
+  loves: ["UI/UX design", "traveling", "data storytelling", "engineering mindset"],
+  currentlyLearning: ["advanced analytics", "cleaner interface flow", "smoother UX"],
+  mood: "creating meaningful things with calm energy & soft green aesthetics ✨"
+}</code></pre>
+
+          <ul class="bullets">
+            <li>📊 A Data Analyst who turns messy information into meaningful, useful stories.</li>
+            <li>🎨 A UI/UX Designer who believes clarity comes first — aesthetics follow naturally.</li>
+            <li>🛠️ Engineering-minded thinker who enjoys fixing workflows and simplifying complex systems.</li>
+            <li>✈️ Finds creativity in traveling, exploring new spaces, and enjoying matcha latte.</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-top">
+        <div>
+          <h2 class="section-title">🍃 Selected Projects</h2>
+          <p class="section-desc">A glimpse of my work in UI/UX design, front-end development, and internship projects.</p>
+        </div>
+
+        <div class="tools">
+          <input class="input" id="search" placeholder="Search projects (ui, web, figma, internship, data)..." />
+          <div class="filters" id="filters"></div>
+        </div>
+      </div>
+
+      <div class="grid3" id="projectGrid"></div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="section-top">
+        <div>
+          <h2 class="section-title">📚 Education & Talent Mapping</h2>
+          <p class="section-desc">A simple timeline + strengths that help me grow in the right direction.</p>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card pad reveal">
+          <h3 class="section-h">Education</h3>
+
+          <div class="timeline">
+            <div class="t-row">
+              <div class="t-when">2022 — Now</div>
+              <div class="t-what">
+                <strong>Gunadarma University</strong>
+                <small>Informatics Engineering</small>
+              </div>
+            </div>
+
+            <div class="t-row">
+              <div class="t-when">2019 — 2022</div>
+              <div class="t-what">
+                <strong>Homeschooling ABhome</strong>
+                <small>Senior High School</small>
+              </div>
+            </div>
+
+            <div class="t-row">
+              <div class="t-when">2015 — 2018</div>
+              <div class="t-what">
+                <strong>Ma'rifatussalam Boarding School</strong>
+                <small>Junior High School</small>
+              </div>
+            </div>
+
+            <div class="t-row">
+              <div class="t-when">2009 — 2015</div>
+              <div class="t-what">
+                <strong>Sekolah Alam Tangerang</strong>
+                <small>Elementary School</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card pad reveal">
+          <h3 class="section-h">Talent Mapping</h3>
+          <p class="muted">
+            Talent Mapping helps me understand my natural strengths, how I connect with others, and how I contribute in teams.
+          </p>
+
+          <div class="pill-grid">
+            <span class="pill">Cooperating</span>
+            <span class="pill">Relating</span>
+            <span class="pill">Serving</span>
+            <span class="pill">Assisting</span>
+            <span class="pill">Spiritualizing</span>
+            <span class="pill">Finishing</span>
+            <span class="pill">Selling</span>
+          </div>
+
+          <div class="quote">
+            <em>“Design with intention. Build with clarity. Grow with matcha.” 🍵</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section-top">
+        <div>
+          <h2 class="section-title">🧰 My Sparkly Tech Stack</h2>
+          <p class="section-desc">Soft, readable, and still professional — like matcha latte.</p>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card pad reveal">
+          <h3 class="section-h">Tech Stack Table</h3>
+          <div class="table">
+            <div class="tr th">
+              <div>Area</div>
+              <div>Tools</div>
+            </div>
+            <div class="tr">
+              <div><strong>Front-End</strong></div>
+              <div>HTML · CSS · Bootstrap · Java</div>
+            </div>
+            <div class="tr">
+              <div><strong>Back-End</strong></div>
+              <div>Python · PHP</div>
+            </div>
+            <div class="tr">
+              <div><strong>Database</strong></div>
+              <div>MySQL · PostgreSQL</div>
+            </div>
+            <div class="tr">
+              <div><strong>Design & Tools</strong></div>
+              <div>Figma · Tableau · Canva</div>
+            </div>
+          </div>
+
+          <p class="muted mt12">
+            Whether it’s designing cleaner interfaces or building structured datasets, I enjoy keeping things simple, intentional, and easy to understand.
+          </p>
+        </div>
+
+        <div class="card pad reveal">
+          <h3 class="section-h">Skill Rating</h3>
+
+          <div class="skill-list" id="skillList"></div>
+
+          <div class="mt12">
+            <h4 class="section-h">📦 Things I Love to Build</h4>
+            <ul class="bullets">
+              <li>📈 Dashboards that are both aesthetic and actionable.</li>
+              <li>🧭 User flows & wireframes that guide people effortlessly from point A to B.</li>
+              <li>🛠️ Mini-tools that make work smoother — from clean logsheets to intuitive forms.</li>
+              <li>🌱 Projects that combine design, logic, and purpose into useful experiences.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pad reveal mt14">
+        <h3 class="section-h">🌱 Life Vibes</h3>
+        <div class="vibes">
+          <span class="vibe">🍵 Powered by iced matcha</span>
+          <span class="vibe">✈️ Finds inspiration while traveling</span>
+          <span class="vibe">🎨 Obsessed with clean UI & soft palettes</span>
+          <span class="vibe">🧊 Minimalist aesthetic lover</span>
+          <span class="vibe">✨ Believes good design starts with empathy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="section-top">
+        <div>
+          <h2 class="section-title">🤝 Let’s Be Friends!</h2>
+          <p class="section-desc">Feel free to reach out — I love meaningful conversations over a cup of matcha 🍵</p>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card pad reveal">
+          <h3 class="section-h">Contact Info</h3>
+
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:saffasn03@gmail.com">
+              <span class="ci-left">
+                <span class="app-icon" aria-hidden="true">
+                  <!-- Email -->
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M24 21H0V3h24v18zM2 19h20V7.238l-10 8.6-10-8.6V19zm20-13.562V5H2v.438l10 8.6 10-8.6z"/>
+                  </svg>
+                </span>
+                <span> Email: saffasn03@gmail.com</span>
+              </span>
+              <span class="arrow">→</span>
+            </a>
+
+            <a class="contact-item" href="https://www.instagram.com/_sappuyy_/" target="_blank" rel="noreferrer">
+              <span class="ci-left">
+                <span class="app-icon ig" aria-hidden="true">
+                  <!-- Instagram -->
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0Z"/>
+                    <path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.3.1 2.2.3 3 .6.9.3 1.6.7 2.3 1.4.7.7 1.1 1.4 1.4 2.3.3.8.5 1.7.6 3 .1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.3-.3 2.2-.6 3-.3.9-.7 1.6-1.4 2.3-.7.7-1.4 1.1-2.3 1.4-.8.3-1.7.5-3 .6-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.3-.1-2.2-.3-3-.6-.9-.3-1.6-.7-2.3-1.4-.7-.7-1.1-1.4-1.4-2.3-.3-.8-.5-1.7-.6-3-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.3.3-2.2.6-3 .3-.9.7-1.6 1.4-2.3.7-.7 1.4-1.1 2.3-1.4.8-.3 1.7-.5 3-.6 1.3-.1 1.7-.1 4.9-.1Zm0 2c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.6.2-1 .5-1.5.9-.4.4-.7.9-.9 1.5-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.6.5 1 .9 1.5.4.4.9.7 1.5.9.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.6-.2 1-.5 1.5-.9.4-.4.7-.9.9-1.5.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.6-.5-1-.9-1.5-.4-.4-.9-.7-1.5-.9-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1Z"/>
+                  </svg>
+                </span>
+                <span> Instagram @_sappuyy_</span>
+              </span>
+              <span class="arrow">→</span>
+            </a>
+
+            <a class="contact-item" href="https://www.tiktok.com/@mitekeil_?_r=1&_t=ZS-91vsT99Zi2z" target="_blank" rel="noreferrer">
+              <span class="ci-left">
+                <span class="app-icon tt" aria-hidden="true">
+                  <!-- TikTok (simple) -->
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M16.7 2h-2.8v13.2a3.5 3.5 0 1 1-3-3.4V9a6.2 6.2 0 1 0 6.2 6.2V8.7c1.3.9 2.8 1.4 4.4 1.5V7.5c-2.5-.2-4.5-2.1-4.8-4.6Z"/>
+                  </svg>
+                </span>
+                <span> TikTok @mitekeil_</span>
+              </span>
+              <span class="arrow">→</span>
+            </a>
+
+            <a class="contact-item" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+              <span class="ci-left">
+                <span class="app-icon in" aria-hidden="true">
+                  <!-- LinkedIn -->
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M4.98 3.5A2.48 2.48 0 0 1 2.5 6 2.48 2.48 0 0 1 0 3.5 2.48 2.48 0 0 1 2.5 1a2.48 2.48 0 0 1 2.48 2.5ZM0 8h5v16H0V8Zm7.98 0H13v2.2h.08C13.8 8.9 15.5 7.7 18 7.7c5.1 0 6 3.3 6 7.7V24h-5v-7.6c0-1.8 0-4.1-2.5-4.1s-2.9 2-2.9 4V24H7.98V8Z"/>
+                  </svg>
+                </span>
+                <span> LinkedIn</span>
+              </span>
+              <span class="arrow">→</span>
+            </a>
+
+            <a class="contact-item" href="https://github.com/" target="_blank" rel="noreferrer">
+              <span class="ci-left">
+                <span class="app-icon gh" aria-hidden="true">
+                  <!-- GitHub -->
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.2c-3.34.73-4.04-1.41-4.04-1.41-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1.01-.32 3.3 1.23.96-.27 1.99-.4 3.01-.4 1.02 0 2.05.13 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.82.58C20.56 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0Z"/>
+                  </svg>
+                </span>
+                <span> GitHub</span>
+              </span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+
+
+          <div class="footer-quote">
+            <em>"Made with 💚 matcha latte, curiosity, and a little chaos — good things are built one calm step at a time."</em>
+          </div>
+        </div>
+
+        <div class="card pad reveal">
+          <h3 class="section-h">Send a Message</h3>
+          <p class="muted">Form ini versi front-end (tanpa backend). Tombol akan membuka email draft otomatis.</p>
+
+          <form id="contactForm" class="form">
+            <label>
+              <span>Name</span>
+              <input class="input" id="fName" placeholder="Your name..." required />
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea class="textarea" id="fMsg" rows="5" placeholder="Write something cozy..." required></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">🍵 Send via Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="wrap footer">
+      <div>© <span id="year"></span> — Designed & built with matcha vibes 🍵</div>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <div class="modal-head">
+        <div>
+          <div id="mTitle" class="m-title">Project</div>
+          <div id="mMeta" class="m-meta">Meta</div>
+        </div>
+        <button class="x" id="closeModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <p id="mDesc" class="muted"></p>
+        <ul id="mBullets" class="bullets"></ul>
+        <div class="modal-links" id="mLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
